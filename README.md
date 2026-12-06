@@ -41,26 +41,21 @@
 
 ## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/MalikAsadCodes/ShopHub">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MalikAsadCodes&repo=ShopHub&theme=radical&hide_border=true" />
-  </a>
-  <a href="https://github.com/MalikAsadCodes/dsa-lab-code">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MalikAsadCodes&repo=dsa-lab-code&theme=radical&hide_border=true" />
-  </a>
-</p>
+| Project | What it does | Tech |
+|---|---|---|
+| [**ShopHub**](https://github.com/MalikAsadCodes/ShopHub) | Desktop shop app for Pakistani shops: product list, cart, cash on delivery, khata (credit) ledger, qist (installments) and wholesale prices | `C++` `Qt` |
+| [**dsa-lab-code**](https://github.com/MalikAsadCodes/dsa-lab-code) | My code for the Data Structures and Algorithms labs: linked lists, stack, queue and more | `C++` `DSA` |
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MalikAsadCodes&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MalikAsadCodes&layout=compact&theme=radical&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=MalikAsadCodes&theme=radical&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MalikAsadCodes&theme=radical&hide_border=true" />
+  <img src="https://ghchart.rshah.org/ff69b4/MalikAsadCodes" alt="My contributions" />
 </p>
 
 <!-- Bottom banner -->
