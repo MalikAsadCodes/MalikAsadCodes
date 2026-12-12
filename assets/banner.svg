@@ -1,0 +1,35 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-labelledby="title">
+  <title id="title">Hafiz Muhammad Asad • C++ developer</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".4">
+      <stop stop-color="#080f20"/><stop offset="1" stop-color="#102957"/>
+    </linearGradient>
+    <linearGradient id="ice" x2="1" y2="1">
+      <stop stop-color="#74fff4"/><stop offset="1" stop-color="#3480ff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" fill="#72dfff" opacity=".24"/>
+    </pattern>
+    <path id="hex" d="M0 -83 72 -41.5V41.5L0 83 -72 41.5V-41.5Z"/>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .intro { animation: enter .85s ease-out }
+        @keyframes enter { from { opacity: .65; transform: translateY(7px) } to { opacity: 1; transform: translateY(0) } }
+      }
+    </style>
+  </defs>
+  <rect width="960" height="250" rx="20" fill="url(#night)"/>
+  <rect x="648" y="5" width="288" height="240" fill="url(#grid)"/>
+  <g transform="translate(805 125)" stroke="url(#ice)" fill="none" stroke-linejoin="round">
+    <use xlink:href="#hex" transform="scale(1.35)" opacity=".22"/>
+    <use xlink:href="#hex" transform="scale(1.17)" opacity=".48"/>
+    <use xlink:href="#hex" fill="#0b1c39" stroke-width="3"/>
+    <path d="M-25 -22 -49 0 -25 22 M25 -22 49 0 25 22 M9 -34 -9 34" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="87" cy="50" r="5" fill="#69f5ff"/>
+  </g>
+  <g class="intro" font-family="Segoe UI,Arial,sans-serif">
+    <text x="50" y="67" fill="#6ee7fc" font-family="Consolas,monospace" font-size="26" letter-spacing="2">@MalikAsadCodes</text>
+    <text x="47" y="136" fill="#f6faff" font-weight="700" font-size="51" letter-spacing="-1.5">Hafiz Muhammad Asad</text>
+    <text x="50" y="196" fill="#bad6f8" font-size="34">C++ developer</text>
+  </g>
+</svg>

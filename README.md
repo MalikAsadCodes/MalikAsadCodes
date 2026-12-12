@@ -1,64 +1,65 @@
-<!-- Top banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hafiz%20Muhammad%20Asad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20Student%20%7C%20C%2B%2B%20Developer%20%7C%20Future%20ML%20Engineer&descAlignY=58&descSize=16" />
-</p>
+![Hafiz Muhammad Asad • C++ developer](assets/banner.svg)
 
-<!-- Typing animation -->
-<p align="center">
-  <a href="https://github.com/MalikAsadCodes">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Asad+%F0%9F%91%8B;CS+Student+at+COMSATS+%F0%9F%8E%93;I+love+C%2B%2B+and+DSA+%E2%9A%A1;Learning+Machine+Learning+%F0%9F%A4%96" alt="Typing SVG" />
-  </a>
-</p>
+# Hi, I’m Asad
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MalikAsadCodes&label=Profile%20Views&color=ff69b4&style=for-the-badge" />
-</p>
+I’m a **C++ developer** and Computer Science student at **COMSATS University, Wah Campus**. I build desktop software for everyday tasks, from tracking a customer’s outstanding balance to flagging students who might need academic support.
 
----
+## Featured projects
 
-## 👨‍💻 About Me
+### [ShopHub](https://github.com/MalikAsadCodes/ShopHub)
 
-- 🎓 Computer Science student at **COMSATS University** (Class of 2029)
-- ⚡ Strong in **C++** and **Data Structures & Algorithms**
-- 🤖 Now learning **Machine Learning** with Python
-- 🎯 Goal: become an **AI / Data Science** engineer
+**Retail management for Pakistani shops** · C++17 · Qt 6 · SQLite
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/shop-dark.png">
+  <img src="assets/shop.png" width="100%" alt="ShopHub catalog with product filters, prices in rupees, stock levels and cart controls">
+</picture>
 
-## 🛠️ Skills
+ShopHub keeps sales, stock and customer balances in one desktop app. A shopkeeper can set wholesale prices by quantity, take cash-on-delivery orders and track two common payment arrangements.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/DSA-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+- **Khata** records purchases on credit and repayments against a customer’s balance.
+- **Qist** splits a purchase into monthly installments and tracks payments.
 
----
+The Qt tests cover pricing rules, database operations with in-memory SQLite and GUI journeys such as checkout.
 
-## 🚀 Featured Projects
+[Architecture](https://github.com/MalikAsadCodes/ShopHub/blob/main/docs/ARCHITECTURE.md) · [Test source](https://github.com/MalikAsadCodes/ShopHub/tree/main/tests) · [More screenshots](https://github.com/MalikAsadCodes/ShopHub/tree/main/docs/screenshots)
 
-| Project | What it does | Tech |
-|---|---|---|
-| [**ShopHub**](https://github.com/MalikAsadCodes/ShopHub) | Desktop shop app for Pakistani shops: product list, cart, cash on delivery, khata (credit) ledger, qist (installments) and wholesale prices | `C++` `Qt` |
-| [**dsa-lab-code**](https://github.com/MalikAsadCodes/dsa-lab-code) | My code for the Data Structures and Algorithms labs: linked lists, stack, queue and more | `C++` `DSA` |
+### [Student Record System](https://github.com/MalikAsadCodes/CloudExify-Project-2)
 
----
+A C++17 console app for managing student records, reviewing academic alerts, screening for scholarships and exporting CSV reports.
 
-## 📊 GitHub Stats
+### [DSA Labs](https://github.com/MalikAsadCodes/dsa-lab-code)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MalikAsadCodes&theme=radical&hide_border=true" />
-</p>
+My C++ coursework on data structures and algorithms, including linked lists, stacks and queues.
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/ff69b4/MalikAsadCodes" alt="My contributions" />
-</p>
+## Technical skills
 
-<!-- Bottom banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
-</p>
+![C++ programming, Qt interfaces, SQLite databases and Git version control](assets/tools.svg)
+
+- **Core programming** — C++17, data structures and algorithms
+- **Desktop development** — Qt 6, Qt Test
+- **Databases** — SQLite and SQL Server
+- **Developer tools** — Git, GitHub and CMake
+
+### Currently learning
+
+I’m learning Python for web scraping and automation, and exploring data engineering through the steps of cleaning and storing collected data. I’m also studying NumPy and the foundations of AI and machine learning.
+
+## GitHub activity
+
+[![Public repositories owned by MalikAsadCodes and the subset with C++ as the primary language](https://raw.githubusercontent.com/MalikAsadCodes/MalikAsadCodes/output/stats.svg)](https://github.com/MalikAsadCodes?tab=repositories)
+
+Counts include public repositories I own, including forks. The C++ count uses GitHub’s primary language for each repository.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MalikAsadCodes/MalikAsadCodes/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/MalikAsadCodes/MalikAsadCodes/output/snake.svg" width="100%" alt="GitHub contributions by day over the past year. Stronger blue indicates more activity.">
+</picture>
+
+[View daily contribution counts on GitHub](https://github.com/MalikAsadCodes)
+
+## Contact and collaboration
+
+I’m open to software development internships, particularly roles involving C++ or desktop applications. [Email me at malikasad3021@gmail.com](mailto:malikasad3021@gmail.com) about a role or interview.
+
+For open-source collaboration, [start a ShopHub issue](https://github.com/MalikAsadCodes/ShopHub/issues) with a workflow you’d like to improve or a bug you can reproduce.
