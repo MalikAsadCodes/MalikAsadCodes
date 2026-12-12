@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="104" viewBox="0 0 560 104" role="img">
+  <title>8 public repositories, 7 primarily C++</title>
+  <rect width="560" height="104" rx="14" fill="#0c1931"/>
+  <path d="M280 20v64" stroke="#375579"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#edf6ff" font-size="21">
+    <g font-size="36" font-weight="bold" fill="#68e5fc">
+      <text x="140" y="49">8</text>
+      <text x="420" y="49">7</text>
+    </g>
+    <text x="140" y="81">Public repositories</text>
+    <text x="420" y="81">Primarily C++</text>
+  </g>
+</svg>
