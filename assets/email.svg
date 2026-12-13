@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="44" viewBox="0 0 144 44" role="img" aria-labelledby="title">
+  <title id="title">Email Asad</title>
+  <rect width="144" height="44" rx="10" fill="#60e3fc"/>
+  <g fill="none" stroke="#081931" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="15" y="15" width="20" height="14" rx="2"/>
+    <path d="m16 16 9 7 9-7"/>
+  </g>
+  <text x="46" y="28" fill="#081931" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">Email Asad</text>
+</svg>

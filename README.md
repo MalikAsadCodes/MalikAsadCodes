@@ -4,6 +4,8 @@
 
 I’m a **C++ developer** and Computer Science student at **COMSATS University, Wah Campus**. I build desktop software for everyday tasks, from tracking a customer’s outstanding balance to flagging students who might need academic support.
 
+[![Email Asad about an internship](assets/email.svg)](mailto:malikasad3021@gmail.com?subject=Internship%20opportunity) [![Browse featured projects](assets/projects.svg)](#featured-projects)
+
 ## Featured projects
 
 ### [ShopHub](https://github.com/MalikAsadCodes/ShopHub)
@@ -20,6 +22,15 @@ ShopHub keeps sales, stock and customer balances in one desktop app. A shopkeepe
 - **Khata** records purchases on credit and repayments against a customer’s balance.
 - **Qist** splits a purchase into monthly installments and tracks payments.
 
+<details>
+<summary>Explore the ShopHub admin dashboard</summary>
+
+![ShopHub dashboard with sample sales, orders, low-stock alerts and outstanding credit](assets/dashboard.png)
+
+The dashboard shows which orders need attention and which products need restocking. The chart tracks sales over the last 14 days.
+
+</details>
+
 The Qt tests cover pricing rules, database operations with in-memory SQLite and GUI journeys such as checkout.
 
 [Architecture](https://github.com/MalikAsadCodes/ShopHub/blob/main/docs/ARCHITECTURE.md) · [Test source](https://github.com/MalikAsadCodes/ShopHub/tree/main/tests) · [More screenshots](https://github.com/MalikAsadCodes/ShopHub/tree/main/docs/screenshots)
@@ -28,9 +39,28 @@ The Qt tests cover pricing rules, database operations with in-memory SQLite and 
 
 A C++17 console app for managing student records, reviewing academic alerts, screening for scholarships and exporting CSV reports.
 
+<details>
+<summary>Preview the console and explore the implementation</summary>
+
+![Student Record System menu with records, search, analytics, reports and backup options](assets/records.png)
+
+[Project report](https://github.com/MalikAsadCodes/CloudExify-Project-2/blob/main/PROJECT_REPORT.md) · [Testing guide](https://github.com/MalikAsadCodes/CloudExify-Project-2/blob/main/TESTING.md)
+
+</details>
+
 ### [DSA Labs](https://github.com/MalikAsadCodes/dsa-lab-code)
 
 My C++ coursework on data structures and algorithms, including linked lists, stacks and queues.
+
+<details>
+<summary>Browse exercises by topic</summary>
+
+- [Stacks and queues](https://github.com/MalikAsadCodes/dsa-lab-code/tree/main/01_stack_queue_circular)
+- [AVL trees](https://github.com/MalikAsadCodes/dsa-lab-code/tree/main/avl_tree)
+- [Heaps](https://github.com/MalikAsadCodes/dsa-lab-code/tree/main/heap_lab)
+- [Huffman coding](https://github.com/MalikAsadCodes/dsa-lab-code/tree/main/huffman)
+
+</details>
 
 ## Technical skills
 

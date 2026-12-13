@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="44" viewBox="0 0 144 44" role="img" aria-labelledby="title">
+  <title id="title">View projects</title>
+  <rect x=".75" y=".75" width="142.5" height="42.5" rx="10" fill="#0c1931" stroke="#438dda" stroke-width="1.5"/>
+  <text x="12" y="28" fill="#edf6ff" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">View projects</text>
+  <path d="M123 15v14m-6-6 6 6 6-6" fill="none" stroke="#60e3fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
